@@ -1,7 +1,7 @@
 Summary:	Encode and decode quoted printable data
 Name:           qprint
 Version:        1.0
-Release:        10
+Release:        11
 License:        Public Domain
 Group:		Networking/Mail
 URL:		https://www.fourmilab.ch/webtools/qprint/
