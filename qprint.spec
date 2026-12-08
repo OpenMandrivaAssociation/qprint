@@ -1,11 +1,14 @@
 Summary:	Encode and decode quoted printable data
 Name:           qprint
-Version:        1.0
-Release:        11
+Version:        1.1
+Release:        1
 License:        Public Domain
 Group:		Networking/Mail
 URL:		https://www.fourmilab.ch/webtools/qprint/
-Source:         %{name}-%{version}.tar.bz2
+# Upstream 1.1 also ships a Win32 qprint.exe. This archive is the same
+# sources without that binary.
+# https://snapshot.debian.org/file/65e2a4e6b2cf7475b9f0449fef0848d2f6452b89
+Source:         %{name}-%{version}.tar.gz
 BuildRoot:      %{_tmppath}/%{name}-buildroot
 
 BuildRequires:	autoconf
@@ -46,7 +49,7 @@ install -m755 qprint.1 %{buildroot}%{_mandir}/man1/
 
 %files
 %defattr(-,root,root)
-%doc README index.html logo.gif qprint.pdf rfc1521.*
+%doc README index.html logo.gif qprint.pdf
 %{_bindir}/qprint
 %{_mandir}/man1/qprint.1*
 
